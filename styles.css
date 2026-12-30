@@ -26,7 +26,7 @@ a { color:inherit; }
 .hero { max-width:1180px; min-height:calc(100vh - 76px); margin:auto; padding:88px 28px 100px; display:grid; grid-template-columns:1.08fr .92fr; align-items:center; gap:70px; }
 .hero-text { max-width:640px; }
 .eyebrow { color:var(--lavender); font-size:.76rem; letter-spacing:2.2px; font-weight:700; margin-bottom:22px; }
-.hero-text h1 { font:800 clamp(2.7rem,5.4vw,5rem)/1.12 'Manrope',sans-serif; letter-spacing:-3px; margin-bottom:24px; }
+.hero-text h1 { font:800 clamp(2.15rem,3.8vw,3.55rem)/1.16 'Manrope',sans-serif; letter-spacing:-2px; margin-bottom:24px; }
 .hero-text h1 span { color:var(--lavender); }
 .hero-intro { max-width:570px; color:var(--muted); font-size:1.08rem; line-height:1.85; }
 .hero-actions { display:flex; flex-wrap:wrap; gap:14px; margin-top:34px; }
