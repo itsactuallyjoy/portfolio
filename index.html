@@ -9,31 +9,37 @@
 <body>
   <header class="site-header">
     <nav class="nav">
-      <div class="brand">Joy<span>Dev</span></div>
+      <a class="brand" href="#home" aria-label="JoyDev home">Joy<span>Dev</span></a>
       <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#achievements">Achievements</a></li>
-        <li><a href="#blog">Blog</a></li>
-        <li><a href="#personality">Personality</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
     </nav>
   </header>
 
   <main>
-    <section id="hero" class="hero">
+    <section id="home" class="hero">
       <div class="hero-text">
-        <h1>Hi, I'm Joy Chepkurui</h1>
-        <p>A Computer Science student building software, exploring data, and crafting AI-powered solutions.</p>
+        <p class="eyebrow">COMPUTER SCIENCE · DATA · SOFTWARE</p>
+        <h1>Curious mind.<br><span>Purposeful technology.</span></h1>
+        <p class="hero-intro">Hi, I'm Joy Chepkurui — a Computer Science student interested in building useful software, finding meaning in data, and exploring practical AI solutions.</p>
         <div class="hero-actions">
-          <a class="btn primary" href="files/Joy Chepkurui-CV.pdf" download>📄 Download My CV</a>
-          <a class="btn ghost" href="#projects">See Projects</a>
+          <a class="btn primary" href="files/Joy Chepkurui-CV.pdf" download>Download CV <span aria-hidden="true">↗</span></a>
+          <a class="btn ghost" href="#projects">Explore my work</a>
         </div>
+        <div class="hero-meta"><span>Based in Kenya</span><span class="meta-dot"></span><span>Open to opportunities</span></div>
       </div>
       <figure class="hero-media">
-        <img src="images/girl.jpeg" alt="Joy working on a laptop" />
+        <div class="portrait-frame">
+          <img src="images/joy-portrait.webp" alt="Portrait of Joy Chepkurui" />
+        </div>
+        <figcaption class="portrait-caption">A little curiosity goes a long way.</figcaption>
       </figure>
     </section>
 
