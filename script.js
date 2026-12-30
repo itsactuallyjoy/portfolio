@@ -1,14 +1,16 @@
 document.getElementById('year').textContent = new Date().getFullYear();
-document.getElementById("contactForm").addEventListener("submit", function(e) {
-      e.preventDefault();
-      alert("Thank you, " + document.getElementById("name").value + "! Your message has been sent.");
-      this.reset();
-    });
-     // Smooth scrolling for nav links
-    document.querySelectorAll('nav a').forEach(anchor => {
-      anchor.addEventListener('click', function(e) {
-        e.preventDefault();
-        document.querySelector(this.getAttribute('href'))
-          .scrollIntoView({ behavior: 'smooth' });
-      });
-    });
+
+const menuButton = document.querySelector('.nav-toggle');
+const navLinks = document.querySelector('.nav-links');
+
+menuButton?.addEventListener('click', () => {
+  const isOpen = navLinks.classList.toggle('show');
+  menuButton.setAttribute('aria-expanded', String(isOpen));
+});
+
+document.querySelectorAll('.nav-links a').forEach((anchor) => {
+  anchor.addEventListener('click', () => {
+    navLinks.classList.remove('show');
+    menuButton?.setAttribute('aria-expanded', 'false');
+  });
+});
